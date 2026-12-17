@@ -3,9 +3,8 @@
 ### ✨**Welcome to my page**✨
 *I'm Andrea Oleandro*  
   
-☆ Non-Binary Concept Artist (They/Them/She/Her)  
-☆ Will learn any new skill for the fun of it  
-☆ Neurospicy  
+☆ 🏳️‍⚧️ Concept Artist & 3D Artist (She/Her)  
+☆ Will learn any new skill for the fun of it   
 
 How to reach me: *will be updated*
 | Nickname | Platform |
